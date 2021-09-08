@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hello world!</h1>
-  <h3>You can write hello world program step by step with it:eyes:</h3>
+  <h3>You can write a hello world programm with it step by step :eyes:</h3>
 </div>
 
 ## So get started!
