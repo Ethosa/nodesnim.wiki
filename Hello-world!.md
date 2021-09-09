@@ -29,10 +29,10 @@ build:
       call setSizeAnchor(1, 1)
       call setBackgroundColor(Color(31, 45, 62))
 ```
-Let's get straights now.
+Let's get straights now.  
 `build` - is a macro for AST processing with YML-like syntax.  
-`- Scene my_first_scene` -here we create a new node with type `Scene` named `my_first_scene`. 
-`- Label hello_world` - similar to the previous one. 
+`- Scene my_first_scene` -here we create a new node with type `Scene` named `my_first_scene`.  
+`- Label hello_world` - similar to the previous one.  
 `call setText("Hello, world!")` - same as `hello_world.setText("Hello, world!")`.  
 
 And in the end, to make it work ...
