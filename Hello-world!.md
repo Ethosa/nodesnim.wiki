@@ -1,10 +1,10 @@
 <div align="center">
   <h1>Hello world!</h1>
-  <h3>You can write a hello world program with it step by step :eyes:</h3>
+  <h3>You can write a hello world program with it step by step 👀 </h3>
 </div>
 
 ## So get started!
-First, we have to import `nodesnim`. I hope you don't need help installing the library? :eyes:  
+First, we have to import `nodesnim`. I hope you don't need help installing the library? 👀   
 if you still need - https://github.com/Ethosa/nodesnim#install
 ```nim
 import nodesnim
@@ -16,9 +16,9 @@ Window("Hello, world!", 640, 360)
 ```
 `"Hello, world"` - window title.  
 `640, 360` - window size.  
-:eyes:
+👀 
 
-Now we can build our scene! :japanese_goblin:  
+Now we can build our scene! 👺   
 For this, the library uses a specific syntax:
 ```nim
 build:
