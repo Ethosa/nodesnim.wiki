@@ -5,3 +5,4 @@
 
 ## Tutorials
 - [Hello, world!](https://github.com/Ethosa/nodesnim/wiki/Hello-world!)
+- [Stylesheet](https://github.com/Ethosa/nodesnim/wiki/Stylesheet)
