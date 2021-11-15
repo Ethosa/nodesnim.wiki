@@ -2,7 +2,7 @@
 
 # Stylesheet
 ### Using little part of CSS in your program 👀
-This wiki page assumes that you are already familiar with CSS
+This wiki page assumes that you already know with CSS
 
 </div>
 
