@@ -8,7 +8,7 @@ This wiki page assumes that you already known with CSS
 
 #
 
-Firstly we should build our scene, and put a GUI node in it.
+Firstly we should build our scene and put a GUI node in it.
 ```nim
 build:
   - Scene main:
