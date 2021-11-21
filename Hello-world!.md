@@ -24,10 +24,11 @@ For this, the library uses a specific syntax:
 build:
   - Scene my_first_scene:
     - Label hello_world:
-      call setText("Hello, world!")
-      call setTextAlign(0.5, 0.5, 0.5, 0.5)
-      call setSizeAnchor(1, 1)
-      call setBackgroundColor(Color(31, 45, 62))
+      call:
+        setText("Hello, world!")
+        setTextAlign(0.5, 0.5, 0.5, 0.5)
+        setSizeAnchor(1, 1)
+        setBackgroundColor(Color(31, 45, 62))
 ```
 Let's get straights now.  
 `build` - is a macro for AST processing with YML-like syntax.  
