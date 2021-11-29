@@ -6,3 +6,4 @@
 ## Tutorials
 - [Hello, world!](https://github.com/Ethosa/nodesnim/wiki/Hello-world!)
 - [Stylesheet](https://github.com/Ethosa/nodesnim/wiki/Stylesheet)
+- [Custom themes](https://github.com/Ethosa/nodesnim/wiki/Custom-themes)
