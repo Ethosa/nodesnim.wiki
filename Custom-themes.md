@@ -1,11 +1,11 @@
 <div align="center">
 
-# Custom themes
+# Custom Themes
 ### Using default themes and adding your themes.
 
 </div>
 
-## Default themes
+## Default Themes
 There are only two themes by default - dark (`default`) and light (`light`).  
 The selected theme is `default`.
 
@@ -14,7 +14,7 @@ To change the theme, you just need to call the following procedure:
 changeTheme("light")
 ```
 
-## Adding theme
+## Adding Theme
 Adding a theme is a little tricky. You must prescribe the required colors.
 ```nim
 addTheme(newTheme(
